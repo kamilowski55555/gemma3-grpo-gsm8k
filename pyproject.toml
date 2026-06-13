@@ -1,0 +1,20 @@
+[project]
+name = "grpo-unsloth"
+version = "0.1.0"
+description = "GRPO fine-tuning with Unsloth on GSM8K"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "unsloth",
+    "vllm==0.17.0",
+    "trl",
+    "transformers",
+    "datasets",
+    "pillow",
+    "ipykernel",
+    "wandb",
+    "python-dotenv",
+]
+
+[tool.uv]
+torch-backend = "cu128"
